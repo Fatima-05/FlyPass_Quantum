@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ViewVisaController">
+    <center>
+        <VBox fx:id="visaDetailsPane" alignment="TOP_CENTER" maxHeight="471.0" maxWidth="600.0" minWidth="600.0" prefHeight="357.0" prefWidth="600.0" spacing="10" style="-fx-background-color: white; -fx-padding: 20; -fx-border-color: #0B3D91; -fx-border-width: 2; -fx-border-radius: 5;">
+            <padding>
+                <Insets bottom="20" left="20" right="20" top="20" />
+            </padding>
+
+            <Label fx:id="headerLabel" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0B3D91;" text="VISA" />
+
+            <Label fx:id="visaTypeHeader" style="-fx-font-size: 18px; -fx-text-fill: #333333;" text="TYPE" />
+
+            <GridPane hgap="10" maxWidth="200.0" vgap="5">
+                <Label text="Name:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <Label fx:id="nameLabel" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="CNIC:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <Label fx:id="cnicLabel" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Passport:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <Label fx:id="passportLabel" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Citizenship:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <Label fx:id="citizenshipLabel" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <Label text="Issue Date:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <Label fx:id="issueDateLabel" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <Label text="Expiry Date:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <Label fx:id="expDateLabel" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                <Label text="Visa No:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                <Label fx:id="visaNoLabel" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                <columnConstraints>
+                    <ColumnConstraints />
+                    <ColumnConstraints />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                </rowConstraints>
+            </GridPane>      
+
+            <VBox alignment="CENTER" spacing="2" style="-fx-padding: 10 0 0 0;">
+                <Text fx:id="mrzLine1">
+                    <font>
+                        <Font name="Courier New" size="12" />
+                    </font>
+                </Text>
+                <Text fx:id="mrzLine2">
+                    <font>
+                        <Font name="Courier New" size="12" />
+                    </font>
+                </Text>
+                </VBox>
+
+            <HBox fx:id="btnBox" alignment="CENTER" spacing="15" style="-fx-padding: 20 0 0 0;">
+                <Button onAction="#goBack" style="-fx-background-color: #0B3D91; -fx-text-fill: white; -fx-font-size: 14px;" text="Back" />
+                <Button onAction="#handlePrint" style="-fx-background-color: #0B3D91; -fx-text-fill: white; -fx-font-size: 14px;" text="Print" />
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
